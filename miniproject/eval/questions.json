@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What is the minimum attendance percentage required in each course to write the end semester examination?",
+    "expected_file": "Vellalar_Academic_Regulations_Sample.pdf",
+    "expected_page": 1,
+    "keyword": "80"
+  },
+  {
+    "question": "How many marks does Continuous Assessment Test 1 carry?",
+    "expected_file": "Vellalar_Academic_Regulations_Sample.pdf",
+    "expected_page": 2,
+    "keyword": "15"
+  },
+  {
+    "question": "What is the revaluation fee per course?",
+    "expected_file": "Vellalar_Academic_Regulations_Sample.pdf",
+    "expected_page": 3,
+    "keyword": "400"
+  },
+  {
+    "question": "What is the due date to pay tuition fees for the even semester?",
+    "expected_file": "Vellalar_Academic_Regulations_Sample.pdf",
+    "expected_page": 4,
+    "keyword": "15 December 2026"
+  },
+  {
+    "question": "How many books can undergraduate students borrow from the central library at a time?",
+    "expected_file": "Vellalar_Academic_Regulations_Sample.pdf",
+    "expected_page": 5,
+    "keyword": "4"
+  },
+  {
+    "question": "What is the fine per day per book for late return in the library?",
+    "expected_file": "Vellalar_Academic_Regulations_Sample.pdf",
+    "expected_page": 5,
+    "keyword": "2"
+  },
+  {
+    "question": "What is the hostel mess fee per month?",
+    "expected_file": null,
+    "expected_page": null,
+    "keyword": "could not find"
+  },
+  {
+    "question": "What is the college bus route from Coimbatore?",
+    "expected_file": null,
+    "expected_page": null,
+    "keyword": "could not find"
+  }
+]
